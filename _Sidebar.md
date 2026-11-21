@@ -13,3 +13,8 @@
 - [[系统管理与运维]]
 - [[部署指南]]
 - [[开发指南与架构]]
+- [[approval-attachments|审批附件]]
+- [[license-activation|授权激活]]
+- [[plugin-sdk|插件 SDK]]
+- [[i18n-page-progress|前端页面 i18n 进度]]
+- [[i18n-page-review|页面中文字符串核对记录]]
