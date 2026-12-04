@@ -13,6 +13,7 @@
 - [[系统管理与运维]]
 - [[部署指南]]
 - [[开发指南与架构]]
+- [[审批中心]]
 - [[approval-attachments|审批附件]]
 - [[license-activation|授权激活]]
 - [[plugin-sdk|插件 SDK]]
